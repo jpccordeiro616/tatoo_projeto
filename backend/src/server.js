@@ -14,5 +14,16 @@ app.get('/api/status', async (req, res) => {
   }
 });
 
+// API
+app.use('/api/servicos', require('./routes/servicos'));
+app.use('/api/categorias', require('./routes/categorias'));
+app.use('/api/contatos', require('./routes/contatos'));
+
+// PRA QUANDO DER ERRO CHAMAR ISSO
+app.use((err, req, res, next) => {
+  console.error(err);
+  res.status(500).json({ erro: 'Erro interno no servidor' });
+});
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`API rodando em http://localhost:${PORT}`));
