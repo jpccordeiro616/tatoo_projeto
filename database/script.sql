@@ -1,3 +1,5 @@
+SET NAMES utf8mb4;
+
 DROP DATABASE IF EXISTS tinta_viva;
 CREATE DATABASE tinta_viva
   CHARACTER SET utf8mb4
@@ -12,7 +14,7 @@ CREATE TABLE categorias (
   descricao VARCHAR(255)
 );
 
--- Serviços oferecidos pelo estúdio
+-- Serviços
 CREATE TABLE servicos (
   id               INT AUTO_INCREMENT PRIMARY KEY,
   categoria_id     INT            NOT NULL,
@@ -29,7 +31,7 @@ CREATE TABLE servicos (
     ON UPDATE CASCADE ON DELETE RESTRICT
 );
 
--- Mensagens recebidas pelo formulário de contato
+-- Mensagens recebidas
 CREATE TABLE contatos (
   id          INT AUTO_INCREMENT PRIMARY KEY,
   nome        VARCHAR(100) NOT NULL,
