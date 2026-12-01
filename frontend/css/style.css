@@ -34,3 +34,19 @@ footer {
   font-size: 14px;
   color: #666;
 }
+
+form input[type="checkbox"] {
+  display: inline;
+  width: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: left;
+}

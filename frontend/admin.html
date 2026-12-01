@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Tinta Viva Estúdio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Início</a> |
+    <a href="servicos.html">Serviços</a> |
+    <a href="contato.html">Contato</a> |
+    <a href="admin.html">Admin</a>
+  </nav>
+
+  <h1>Área administrativa</h1>
+
+  <form id="form-login">
+    <h2>Login</h2>
+    <label>Usuário <input name="usuario" required autocomplete="username"></label>
+    <label>Senha <input name="senha" type="password" required autocomplete="current-password"></label>
+    <button type="submit">Entrar</button>
+    <p id="aviso-login" class="erro"></p>
+  </form>
+
+  <div id="painel" hidden>
+  <button id="sair">Sair</button>
+
+  <h2 id="titulo-form">Novo serviço</h2>
+  <form id="form-servico">
+    <input type="hidden" name="id">
+    <label>Nome <input name="nome" required></label>
+    <label>Categoria <select name="categoria_id" required></select></label>
+    <label>Descrição <textarea name="descricao" rows="3" required></textarea></label>
+    <label>Preço a partir de (R$) <input name="preco_a_partir" type="number" min="0" step="0.01" required></label>
+    <label>Duração estimada <input name="duracao_estimada" placeholder="Ex.: 2 a 3 horas" required></label>
+    <label><input name="destaque" type="checkbox"> Destaque</label>
+    <button type="submit">Salvar</button>
+    <button type="button" id="cancelar">Cancelar</button>
+  </form>
+
+  <p id="aviso"></p>
+
+  <h2>Serviços cadastrados</h2>
+  <table>
+    <thead>
+      <tr><th>Nome</th><th>Categoria</th><th>Preço</th><th>Ações</th></tr>
+    </thead>
+    <tbody id="tabela"></tbody>
+  </table>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
