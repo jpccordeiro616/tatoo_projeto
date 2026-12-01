@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Tinta Viva Estúdio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Início</a> |
+    <a href="servicos.html">Serviços</a> |
+    <a href="contato.html">Contato</a>
+  </nav>
+
+  <h1>Contato</h1>
+
+  <form id="form-contato">
+    <label>Nome <input name="nome" required></label>
+    <label>E-mail <input name="email" type="email" required></label>
+    <label>Telefone <input name="telefone" type="tel" placeholder="(11) 99999-9999" required></label>
+    <label>Serviço de interesse
+      <select name="servico_id">
+        <option value="">Ainda não sei</option>
+      </select>
+    </label>
+    <label>Mensagem <textarea name="mensagem" rows="5" required></textarea></label>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p id="aviso"></p>
+
+  <script src="js/api.js"></script>
+  <script src="js/contato.js"></script>
+</body>
+</html>

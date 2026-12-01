@@ -9,7 +9,7 @@ const SELECT_SERVICOS = `
     FROM servicos s
     JOIN categorias c ON c.id = s.categoria_id`;
 
-// Confere os dados enviados e devolve os erros encontrados
+// Confere os dados enviados e devolve os erros
 function validar(body) {
   const dados = {
     nome: String(body.nome || '').trim(),

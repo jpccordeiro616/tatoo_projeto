@@ -1,9 +1,13 @@
 require('dotenv').config();
+const path = require('path');
 const express = require('express');
 const db = require('./db');
 
 const app = express();
 app.use(express.json());
+
+// Frontend
+app.use(express.static(path.join(__dirname, '..', '..', 'frontend')));
 
 app.get('/api/status', async (req, res) => {
   try {
