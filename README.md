@@ -1,4 +1,4 @@
-# Tinta Viva Estúdio
+# KJ Ink Studio
 
 Site de um estúdio de tatuagem e piercing (empresa fictícia).
 
