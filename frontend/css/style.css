@@ -167,14 +167,17 @@ th, td {
   text-align: left;
 }
 
-.admin {
+.admin,
+.pagina {
   background-color: #111;
   color: white;
   min-height: 100vh;
-  padding: 20px;
+  padding: 100px 20px 20px; /* espaço para a barra do menu */
+  box-sizing: border-box;
 }
 
-.admin nav {
+.admin nav,
+.pagina nav {
   position: absolute;
   top: 0;
   left: 0;
@@ -194,7 +197,8 @@ th, td {
   z-index: 10;
 }
 
-.admin nav a {
+.admin nav a,
+.pagina nav a {
   color: white;
   text-decoration: none;
   font-size: 22px;
@@ -203,11 +207,13 @@ th, td {
   border-right: 1px solid #ffffff;
 }
 
-.admin nav a:last-child {
+.admin nav a:last-child,
+.pagina nav a:last-child {
   border-right: none;
 }
 
-.admin nav a:hover {
+.admin nav a:hover,
+.pagina nav a:hover {
   color: #292929;
 }
 /* CAMPOS DE LOGIN DO ADMIN */
@@ -259,3 +265,46 @@ th, td {
   color: white;
   margin-bottom: 25px;
 }
+
+/* CAMPOS E BOTÃO DO CONTATO (mesmo estilo do login) */
+.pagina form input,
+.pagina form select,
+.pagina form textarea {
+  background: rgba(150, 150, 150, 0.18);
+  border: 1px solid rgba(200, 200, 200, 0.45);
+  color: white;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.pagina form select option {
+  color: black;
+}
+
+.pagina form button {
+  background: rgba(150, 150, 150, 0.18);
+  border: 1px solid rgba(200, 200, 200, 0.45);
+  color: white;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagina form button:hover {
+  background: rgba(180, 180, 180, 0.35);
+  border-color: white;
+}
+
+/* CARTÕES DE SERVIÇO */
+.pagina .servico {
+  border: 1px solid rgba(200, 200, 200, 0.45);
+  background: rgba(150, 150, 150, 0.12);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.pagina .sucesso { color: #6fdc8c; }
+.pagina .erro { color: #ff7b7b; }
